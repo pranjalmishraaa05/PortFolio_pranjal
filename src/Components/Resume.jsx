@@ -236,7 +236,9 @@ const Resume = () => {
                                     <li>Social Media Support & Engagement</li>
                                     <li>Content Coordination & Campaign Assistance</li>
                                     <li>Communication & Community Building</li>
+                                    <li>Brand Outreach & Event Promotion</li>
                                     <li>Networking & Partnership Development</li>
+                                    <li>Leadership & Team Coordination</li>
                                     <li>Strategic Thinking & Problem Solving</li>
                                 </ul>
                             </div>
@@ -251,8 +253,8 @@ const Resume = () => {
                         </div>
                         <ul className="text-neutral-400 text-sm space-y-3 list-disc pl-5">
                             <li>Co-Founder, Elite Vendz (Jan 2026 - Present): Co-leading automated beverage vending solutions in high-footfall locations with focus on partnerships and operations.</li>
-                            <li>Founder & CEO, Lehzaaa (Present): Building a fashion-tech platform connecting emerging designers with budget-conscious consumers.</li>
-                            <li>Founder, Nexora Web Development Agency (Feb 2025 - Sep 2025): Delivered websites and digital solutions for startups and small businesses.</li>
+                            <li>Founder & CEO, Lehzaaa (Feb 2025 - Sep 2025): Building a fashion-tech platform connecting emerging designers with budget-conscious consumers.</li>
+                            <li>Founder, Nexora Web Development Agency (Dec 2025 - Present): Delivered websites and digital solutions for startups and small businesses.</li>
                             <li>Marketing & Media Shoot Contributor, College Branding Initiatives (Feb 2025 - Sep 2025): Supported digital content and influencer-led promotional campaigns.</li>
                             <li>Sales Intern, JMES Nagpur (Apr 2025 - May 2025): Assisted fundraising outreach, investor communication, and market research.</li>
                             <li>Networking Specialist, Finance Club (Feb 2025 - Oct 2025): Managed outreach communications to improve event participation and collaboration.</li>

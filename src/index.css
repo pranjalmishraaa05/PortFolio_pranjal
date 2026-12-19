@@ -17,3 +17,55 @@ body {
     -moz-osx-font-smoothing: grayscale;
     overscroll-behavior-y: none;
 }
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-50% - 0.5rem));
+    }
+}
+
+@keyframes scan {
+    from {
+        transform: translateY(-10vh);
+    }
+
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.emperor-mascot {
+    transition: opacity 0.5s;
+}
+
+html[data-journey='1'] .emperor-mascot {
+    opacity: 0;
+    pointer-events: none !important;
+}
+
+html[data-journey='1'] .emperor-mascot * {
+    pointer-events: none !important;
+}
+
+@media (max-width: 1023px) {
+    html[data-journey='1'] .empire-launcher {
+        opacity: 0 !important;
+        pointer-events: none;
+    }
+}
