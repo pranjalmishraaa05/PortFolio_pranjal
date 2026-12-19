@@ -1,15 +1,17 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { EncryptedText } from './ui/encrypted-text';
+import { Counter } from './ui/motion-kit';
 
-const LoadingScreen = ({ onLoadingComplete }) => {
+const LoadingScreen = ({ onLoadingComplete, duration = 3000 }) => {
     useEffect(() => {
         const timer = setTimeout(() => {
             onLoadingComplete();
-        }, 3000);
+        }, duration);
 
         return () => clearTimeout(timer);
-    }, [onLoadingComplete]);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
 
     return (
         <motion.div
@@ -52,11 +54,15 @@ const LoadingScreen = ({ onLoadingComplete }) => {
                     />
                 </div>
 
+                <p className="text-neutral-500 font-mono text-xs mt-6 tabular-nums" aria-hidden>
+                    <Counter to={100} duration={duration / 1150} />%
+                </p>
+
                 <motion.p
                     initial={{ opacity: 0 }}
                     animate={{ opacity: [0, 1, 0] }}
                     transition={{ duration: 2, repeat: Infinity }}
-                    className="text-neutral-600 text-[10px] uppercase tracking-[0.5em] mt-6 ml-2"
+                    className="text-neutral-600 text-[10px] uppercase tracking-[0.5em] mt-3 ml-2"
                 >
                     Preparing Experience
                 </motion.p>
